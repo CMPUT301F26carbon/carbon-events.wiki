@@ -2,7 +2,18 @@
 
 CMPUT 301 team project.
 
-## Project Part 2
+## Team Members:
+
+Ansh Rajput- arajput3
+Vaibhav Baswala - baswala
+Aditya Nair - anair5
+Suvir Duggal - SiliconBeast
+Tausif Gasnine Choudhury - tausifha
+Rayner Dcunha - rdcunha
+
+
+
+## Project Part 2 
 
 * [Product Backlog](Product-Backlog)
 * [UI Mockups](UI-Mockups)
