@@ -4,12 +4,12 @@ CMPUT 301 team project.
 
 ## Team Members:
 
-Ansh Rajput- arajput3
-Vaibhav Baswala - baswala
-Aditya Nair - anair5
-Suvir Duggal - SiliconBeast
-Tausif Gasnine Choudhury - tausifha
-Rayner Dcunha - rdcunha
+* Ansh Rajput- arajput3
+* Vaibhav Baswala - baswala
+* Aditya Nair - anair5
+* Suvir Duggal - SiliconBeast
+* Tausif Gasnine Choudhury - tausifha
+* Rayner Dcunha - rdcunha
 
 
 
