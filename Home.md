@@ -30,4 +30,4 @@ Link to our [Project Problem Description](https://ualberta-cmput301.github.io/pr
      * [Create Storyboard / UI Diagrams](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-2:-Storyboard)
      * [Create CRC cards](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-2:-CRC-cards)
      * [Create Wiki Home](https://github.com/CMPUT301F26carbon/carbon-events/wiki)
-     * [Create Wiki Rules](https://github.com/CMPUT301F26carbon/carbon/wiki/1.-Rules)
+     * [Create Wiki Rules](https://github.com/CMPUT301F26carbon/carbon-events/wiki/1.-Rules)
