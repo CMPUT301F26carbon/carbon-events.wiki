@@ -1,3 +1,5 @@
+We met to go over the Project Part 2 requirements and divide the work among the team.
+
 ## Attendance
 - [x] Ansh
 - [x] Suvir
