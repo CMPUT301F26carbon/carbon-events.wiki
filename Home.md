@@ -4,7 +4,7 @@ Link to our [Project Problem Description](https://ualberta-cmput301.github.io/pr
 
 We are building a campsite reservation app that helps users discover campsites, join lottery-based waiting lists, and manage reservations. See the product backlog or CRC cards linked below for features in progress!
 
-# Members:
+## Members:
 
 | CCID  | Github Username | Name |
 | ------------- | ------------- | ------------- |
@@ -15,12 +15,12 @@ We are building a campsite reservation app that helps users discover campsites, 
 | tausifha | [TausifHasnineChoudhury](https://github.com/TausifHasnineChoudhury)  | Tausif Hasnine Choudhury  |
 | baswala | [RedCyrus14](https://github.com/RedCyrus14) | Vaibhav Baswala  |
 
-# Meetings
+## Meetings
 * [Meeting 1: September 23, 2026](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-1:-September-23,-2026)
 * [Meeting 2: October 8, 2026](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-2:-October-8,-2026)
 
 
-# Project Milestones
+## Project Milestones
 * Part 0:
      * [Fill Google form with Team name and member details](https://forms.gle/CdrmFpuyG2bNMJoRA)
 * Part 1:
