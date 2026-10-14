@@ -24,7 +24,7 @@ Link to our [Project Problem Description](https://ualberta-cmput301.github.io/pr
 * Part 0:
      * [Fill Google form with Team name and member details](https://forms.gle/CdrmFpuyG2bNMJoRA)
 * Part 1:
-     * [Create a Repo with GitHub user ID](https://github.com/CMPUT301F26carbon/carbon-events/blob/main/doc/team.txt)
+     * [Create a Repo with GitHub user ID](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-1:-CCID-GitHub-User-Map)
 * Part 2:
      * [Create Product Backlogs](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-2:-Product-Backlog)
      * [Create Storyboard / UI Diagrams](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-2:-Storyboard)
