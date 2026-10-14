@@ -2,7 +2,7 @@
 
 Link to our [Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 
-We are building a campsite reservation app that helps users discover campsites, join lottery-based waiting lists, and manage reservations. See the product backlog or CRC cards linked below for features in progress!
+*We are building a campsite reservation app that helps users discover campsites, join lottery-based waiting lists, and manage reservations. See the product backlog or CRC cards linked below for features in progress!*
 
 ## Members:
 
