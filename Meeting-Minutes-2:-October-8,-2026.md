@@ -1,4 +1,5 @@
-### *We met to go over the [Project Part 2](https://ualberta-cmput301.github.io/projects/project_part2.html) requirements and divide the work among the team.*
+## Agenda
+We met to go over the [Project Part 2](https://ualberta-cmput301.github.io/projects/project_part2.html) requirements and divide the work among the team.
 
 ## Attendance
 - [x] Ansh
