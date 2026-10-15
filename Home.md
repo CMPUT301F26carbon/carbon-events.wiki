@@ -1,4 +1,4 @@
-# Welcome to the Carbon-Events wiki!
+# Welcome to Carbon-Events wiki!
 
 Link to our [Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 
