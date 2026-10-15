@@ -11,3 +11,5 @@
 * Collected everyone's CCID and GitHub username for the team file
 * Set up the team GitHub repo and confirmed everyone has access
 * Agreed on how we'll communicate (e.g., Discord/Slack) and when we'll meet each week
+
+### *We met to go over the Project Part 1 requirements and submitted the url during the meeting.
