@@ -1,4 +1,4 @@
-###* We met to go over the Project Part 1 requirements and submitted the url during the meeting.
+###* We met to go over the Project Part 1 requirements and submitted the url during the meeting.*
 ## Attendance
 - [x] Ansh
 - [x] Suvir 
