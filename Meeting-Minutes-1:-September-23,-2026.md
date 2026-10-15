@@ -1,4 +1,4 @@
-### *We met to go over the Project Part 0 and Project Part 1 requirements and submitted the URLs during the meeting.*
+### *We met to go over the [Project Part 0](https://ualberta-cmput301.github.io/projects/project_part0.html) and [Project Part 1](https://ualberta-cmput301.github.io/projects/project_part1.html) requirements and submitted the URLs during the meeting.*
 ## Attendance
 - [x] Ansh
 - [x] Suvir 
