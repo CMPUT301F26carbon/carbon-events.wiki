@@ -19,4 +19,4 @@
 
 ## Submission Details
 
-Fill out the [Google Form](https://forms.gle/hacTSHeNPwn1MAB68) with Team members' CCIDs and the URL to the [team.txt](https://github.com/CMPUT301F26carbon/carbon-events/blob/main/doc/team.txt) file.
+Fill out the [Google Form](https://forms.gle/hacTSHeNPwn1MAB68) with Team members' CCIDs and the URLs to the [Organization](https://github.com/CMPUT301F26carbon) & [team.txt](https://github.com/CMPUT301F26carbon/carbon-events/blob/main/doc/team.txt) file.
