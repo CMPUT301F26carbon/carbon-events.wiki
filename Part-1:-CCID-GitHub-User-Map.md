@@ -16,3 +16,7 @@
 | Aditya Nair | anair5 | nair-adi |
 | Rayner Dcunha | rdcunha | raynerdcunha |
 | Tausif Hasnine Choudhury | tausifha | TausifHasnineChoudhury |
+
+## Submission Details
+
+Fill out the [Google Form](https://forms.gle/hacTSHeNPwn1MAB68) with Team members' CCIDs and the URL to the [team.txt](https://github.com/CMPUT301F26carbon/carbon-events/blob/main/doc/team.txt) file
