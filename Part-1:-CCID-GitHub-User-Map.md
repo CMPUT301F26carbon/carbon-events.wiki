@@ -1,14 +1,18 @@
-### *Below are the details we submitted for [Project Part 1](https://ualberta-cmput301.github.io/projects/project_part1.html)*
+***Below are the details we submitted for [Project Part 1](https://ualberta-cmput301.github.io/projects/project_part1.html).***
 
-## Members: 
+## Repository
+* **Organization:** [CMPUT301F26carbon](https://github.com/CMPUT301F26carbon)
+* **Repository:** [carbon-events](https://github.com/CMPUT301F26carbon/carbon-events/tree/main)
+* **License:** [Apache License, Version 2.0](https://github.com/CMPUT301F26carbon/carbon-events/blob/main/LICENSE)
+* **Team file:** [doc/team.txt](https://github.com/CMPUT301F26carbon/carbon-events/blob/main/doc/team.txt)
 
-| CCID  | Github Username | 
-| ------------- | ------------- | 
-| arajput3 | rajputansh09 | 
-| suvir1 | SiliconBeast | 
-| baswala | RedCyrus14 | 
-| anair5 | nair-adi  | 
-| rdcunha | raynerdcunha | 
-| tausifha | TausifHasnineChoudhury  | 
+## Members
 
-### *Link to our submission is [here](https://github.com/CMPUT301F26carbon/carbon-events/blob/main/doc/team.txt) !!!*
+| Name | CCID | GitHub Username |
+| ---- | ---- | --------------- |
+| Ansh Rajput | arajput3 | rajputansh09 |
+| Suvir Duggal | suvir1 | SiliconBeast |
+| Vaibhav Baswala | baswala | RedCyrus14 |
+| Aditya Nair | anair5 | nair-adi |
+| Rayner Dcunha | rdcunha | raynerdcunha |
+| Tausif Hasnine Choudhury | tausifha | TausifHasnineChoudhury |
