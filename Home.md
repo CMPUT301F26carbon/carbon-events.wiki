@@ -17,7 +17,8 @@ Link to our [Project Problem Description](https://ualberta-cmput301.github.io/pr
 
 ## Meetings
 * [Meeting 1: September 23, 2026](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-1:-September-23,-2026)
-* [Meeting 2: October 8, 2026](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-2:-October-8,-2026)
+* [Meeting 2: October 08, 2026](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-2:-October-8,-2026)
+* [Meeting 3: October 14, 2026](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-3:-October-14,-2026)
 
 
 ## Project Milestones
