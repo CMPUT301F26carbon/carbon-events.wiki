@@ -14,35 +14,35 @@ We met at the lab with our TA and went over the current progress for [Project Pa
 
 ## Daily SCRUM Updates
 
-Tausif 
-* **Done:** 
-* **Problems:** 
-* **Next:** 
+***Tausif***
+* Done: 
+* Problems:
+* Next:
 
-Vaibhav 
-* **Done:** 
-* **Problems:** 
-* **Next:** 
+***Vaibhav***
+* Done:
+* Problems:
+* Next:
 
-Suvir 
-* **Done:** 
-* **Problems:** 
-* **Next:** 
+***Suvir***
+* Done:
+* Problems:
+* Next:
 
-Aditya 
-* **Done:** 
-* **Problems:** 
-* **Next:** 
+***Aditya*** 
+* Done:
+* Problems:
+* Next:
 
-Ansh 
-* **Done:** 
-* **Problems:** 
-* **Next:** 
+***Ansh***
+* Done:
+* Problems:
+* Next:
 
-Rayner 
-* **Done:** 
-* **Problems:** 
-* **Next:** 
+***Rayner***
+* Done:
+* Problems:
+* Next:
 
 ## Takeaways
 * TA answered all the questions that were asked relevant to the completion of Project Part 2
