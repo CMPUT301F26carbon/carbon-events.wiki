@@ -14,32 +14,32 @@ We met at the lab with our TA and went over the current progress for [Project Pa
 
 ## Daily SCRUM Updates
 
-### Tausif 
+    Tausif 
 * **Done:** 
 * **Problems:** 
 * **Next:** 
 
-### Vaibhav 
+    Vaibhav 
 * **Done:** 
 * **Problems:** 
 * **Next:** 
 
-### Suvir 
+    Suvir 
 * **Done:** 
 * **Problems:** 
 * **Next:** 
 
-### Aditya 
+    Aditya 
 * **Done:** 
 * **Problems:** 
 * **Next:** 
 
-### Ansh 
+    Ansh 
 * **Done:** 
 * **Problems:** 
 * **Next:** 
 
-### Rayner 
+    Rayner 
 * **Done:** 
 * **Problems:** 
 * **Next:** 
