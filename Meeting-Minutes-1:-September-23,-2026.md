@@ -6,7 +6,7 @@ We met to go over the [Project Part 0](https://ualberta-cmput301.github.io/proje
 - [x] Vaibhav
 - [x] Aditya
 - [x] Rayner 
-- [ ] Tausif 
+- [ ] Tausif (Sickness)
 
 ## Takeaways
 * Completed Project Part 0 and Part 1 together
