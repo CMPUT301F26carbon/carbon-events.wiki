@@ -1,6 +1,8 @@
-## Entrant Storyboard
+## Launch Storyboard
 
 ![Launch](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/0-launch.png)
+
+## Entrant Storyboard
 
 ![Navigation and Discovery](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/A1-navigation-discovery.png)
 
