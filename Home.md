@@ -28,7 +28,8 @@ Link to our [Project Problem Description](https://ualberta-cmput301.github.io/pr
      * [Create a Repo with GitHub user ID](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-1:-CCID-GitHub-User-Map)
 * Part 2:
      * [Create Product Backlogs](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-2:-Product-Backlog)
-     * [Create Storyboard / UI Diagrams](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-2:-Storyboard)
+     * [Create Storyboard](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-2:-Storyboard)
+     * [Create UI Mockups](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-2:-UI-Mockups)
      * [Create CRC cards](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-2:-CRC-cards)
      * [Create Wiki Home](https://github.com/CMPUT301F26carbon/carbon-events/wiki)
      * [Create Wiki Rules](https://github.com/CMPUT301F26carbon/carbon-events/wiki/1.-Rules)
