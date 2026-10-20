@@ -15,3 +15,13 @@
 ![Reservations and Ratings](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/A4-reservations-ratings.png)
 
 ![Profile and Settings](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/A5-profile-settings.png)
+
+## Owner Storyboard
+
+![Register Campsite](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/B1A-register-campsite.png)
+
+![Publish, View, and Edit](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/B1B-publish-view-edit.png)
+
+![Lottery Management](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/B2-lottery-management.png)
+
+![Reservations and Communication](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/B3-reservations-communication.png)
