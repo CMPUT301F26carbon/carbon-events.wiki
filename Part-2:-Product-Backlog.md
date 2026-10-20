@@ -1,6 +1,4 @@
-# Product Backlog
-
-Story points use the scale 1, 2, 3, 5, 8 (bigger means more work). Risk is Low, Medium or High. Stories marked **Yes** in the Halfway column will be released for the half-way checkpoint.
+*Story points use the scale 1, 2, 3, 5, 8 (bigger means more work). Risk is Low, Medium or High. Stories marked **Yes** in the Halfway column will be released for the half-way checkpoint.*
 
 ## Entrant
 
