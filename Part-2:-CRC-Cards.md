@@ -1,5 +1,3 @@
-# CRC Cards
-
 ### User
 
 | Responsibilities | Collaborators |
