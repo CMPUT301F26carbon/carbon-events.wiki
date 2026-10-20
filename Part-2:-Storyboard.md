@@ -1,20 +1,20 @@
 ## Launch Storyboard
 
-![Launch](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/0-launch.png)
+![Launch](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/0-launch.png)
 
 ## Entrant Storyboard
 
-![Navigation and Discovery](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/A1-navigation-discovery.png)
+![Navigation and Discovery](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/A1-navigation-discovery.png)
 
-![Filters](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/A1F-filters.png)
+![Filters](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/A1F-filters.png)
 
-![Lottery Participation](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/A2-lottery-participation.png)
+![Lottery Participation](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/A2-lottery-participation.png)
 
-![Winning Reservation](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/A3-winning-reservation.png)
+![Winning Reservation](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/A3-winning-reservation.png)
 
-![Reservations and Ratings](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/A4-reservations-ratings.png)
+![Reservations and Ratings](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/A4-reservations-ratings.png)
 
-![Profile and Settings](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/A5-profile-settings.png)
+![Profile and Settings](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/A5-profile-settings.png)
 
 ## Owner Storyboard
 
@@ -28,6 +28,6 @@
 
 ## Administrator Storyboard
 
-![Admin Browse and Moderate](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/C1-admin-browse-moderate.png)
+![Admin Browse and Moderate](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/C1-ADM~1.PNG)
 
-![Admin Logs and Roles](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/C2-admin-logs-roles.png)
+![Admin Logs and Roles](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/C2-ADM~1.PNG)
