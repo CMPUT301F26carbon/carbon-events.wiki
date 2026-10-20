@@ -18,13 +18,13 @@
 
 ## Owner Storyboard
 
-![Register Campsite](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/B1A-register-campsite.png)
+![Register Campsite](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/B1A-RE~1.PNG)
 
-![Publish, View, and Edit](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/B1B-publish-view-edit.png)
+![Publish, View, and Edit](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/B1B-PU~1.PNG)
 
-![Lottery Management](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/B2-lottery-management.png)
+![Lottery Management](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/B2-LOT~1.PNG)
 
-![Reservations and Communication](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/B3-reservations-communication.png)
+![Reservations and Communication](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/B3-RES~1.PNG)
 
 ## Administrator Storyboard
 
