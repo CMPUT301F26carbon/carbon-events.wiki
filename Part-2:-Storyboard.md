@@ -25,3 +25,9 @@
 ![Lottery Management](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/B2-lottery-management.png)
 
 ![Reservations and Communication](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/B3-reservations-communication.png)
+
+## Administrator Storyboard
+
+![Admin Browse and Moderate](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/C1-admin-browse-moderate.png)
+
+![Admin Logs and Roles](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/C2-admin-logs-roles.png)
