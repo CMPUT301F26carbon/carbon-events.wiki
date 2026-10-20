@@ -16,8 +16,13 @@ We met at the lab with our TA and went over the current progress for [Project Pa
 
 ***Tausif***
 * Done: 
+    * Added all 60 user stories to the project backlog.
+    * Created new labels and categorized user stories based on their Story Points and Risk Level.
+    * Reviewed the UI mockups to ensure each button had a corresponding screen, no screens were missing, and all screens were properly connected.
 * Problems:
+    * Faced some uncertainty when prioritizing user stories based on their Story Points and Risk Level, but resolved it by consulting with team members.
 * Next:
+    * Begin implementing the user stories marked for the halfway checkpoint.
 
 ***Vaibhav***
 * Done:
@@ -35,13 +40,19 @@ We met at the lab with our TA and went over the current progress for [Project Pa
 * Next:
 
 ***Ansh***
-* Done:
+* Done: 
+    * Reviewed the wiki pages up to Meeting Minutes 3.
+    * Assisted Suvir with creating the UI pages.
+    * Created a separate branch for Project Part 1.
 * Problems:
-* Next:
+    * Had some uncertainties about the required UI functionalities, which were resolved through group discussions and communication.
+* Next: 
+    * Continue working on the UI.
+    * Ensure that all buttons function correctly and perform their intended actions.
 
 ***Rayner***
-* Done:
-* Problems:
+* Done: 
+* Problems: 
 * Next:
 
 ## Takeaways
