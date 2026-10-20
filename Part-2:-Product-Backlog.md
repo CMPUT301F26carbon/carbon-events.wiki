@@ -75,4 +75,4 @@
 | US 03.11.01 | As an admin, I should be able to be a campsite owner and/or entrant with my admin profile. | 3 | Medium |  |
 | US 03.12.01 | As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. | 3 | Medium |  |
 
-Note: the problem description gives the win and lose notification stories the same ID (US 01.03.01), so we numbered the lose story US 01.03.02.
+***Note: the problem description gives the win and lose notification stories the same ID (US 01.03.01), so we numbered the lose story US 01.03.02***
