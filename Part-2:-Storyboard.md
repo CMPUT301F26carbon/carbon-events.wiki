@@ -28,6 +28,10 @@
 
 ## Administrator Storyboard
 
-![Admin Browse and Moderate](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/C1-ADM~1.PNG)
+![Admin Campsites](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/C1-ADM~1.PNG)
 
-![Admin Logs and Roles](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/C2-ADM~1.PNG)
+![Admin Profiles](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/C2-ADM~1.PNG)
+
+![Admin Images](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/C3-ADM~1.PNG)
+
+![Admin Logs and Roles](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/master/images/C4-ADM~1.PNG)
