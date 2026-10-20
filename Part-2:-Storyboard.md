@@ -1,5 +1,3 @@
-# All Storyboards are shown below
-
 ## Entrant Storyboard
 
 ![Launch](https://github.com/CMPUT301F26carbon/carbon-events/raw/refs/heads/main/images/0-launch.png)
