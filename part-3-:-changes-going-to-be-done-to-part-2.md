@@ -24,3 +24,6 @@ US 03.05.01 | Admin browses profiles | 2
 </div><!--EndFragment-->
 </body>
 </html>
+
+
+3. Authors cannot approve or merge their own pull request without one approval from another team member. This is enforced on master by a GitHub ruleset.
