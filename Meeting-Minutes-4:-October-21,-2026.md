@@ -37,7 +37,6 @@ We met at the lab with our TA and discussed our current progress for [Project Pa
 ***Tausif***
 * Done:
     * Updated the project wiki.
-    * Looked into object-oriented programming (OOP) principles to help structure and design the app correctly.
     * Discussed Firebase and Firestore setup and integration requirements.
 * Problems:
     * Need to ensure that the app follows appropriate OOP principles and that the database structure supports the app's requirements.
@@ -49,11 +48,11 @@ We met at the lab with our TA and discussed our current progress for [Project Pa
 ***Ansh***
 * Done:
     * Discussed the UML diagram requirements for Project Part 3.
+    * Assisted Suvir and Rayner with coding and implementing user stories in Android Studio.
 * Problems:
     * Need to ensure that the UML diagram accurately represents the app's design and structure.
 * Next:
     * Work on creating and updating the UML diagram.
-    * Assist Suvir and Rayner with coding and implementing user stories in Android Studio.
     * Join the Android Studio implementation with Suvir and Rayner later.
 
 ***Suvir***
@@ -85,7 +84,7 @@ We met at the lab with our TA and discussed our current progress for [Project Pa
 
 ## Action Items
 * **Vaibhav and Aditya:** Review the documentation and prepare test cases, quality assurance, and KDocs.
-* **Tausif:** Continue updating the wiki, work on Firebase/Firestore integration, and apply OOP principles to the app design.
+* **Tausif:** Continue updating the wiki, work on Firebase/Firestore integration, and perform testing and fix any issues found.
 * **Ansh:** Create and update the UML diagram and assist Suvir and Rayner with coding.
 * **Suvir and Rayner:** Continue implementing user stories and testing the app in Android Studio.
 * **All members:** Coordinate their tasks and ensure their work aligns with the Project Part 3 requirements.
