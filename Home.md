@@ -33,3 +33,5 @@ Link to our [Project Problem Description](https://ualberta-cmput301.github.io/pr
      * [Create CRC cards](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-2:-CRC-cards)
      * [Create Wiki Home](https://github.com/CMPUT301F26carbon/carbon-events/wiki)
      * [Create Wiki Rules](https://github.com/CMPUT301F26carbon/carbon-events/wiki/1.-Rules)
+* Part 3:
+     * [Fix Product Backlogs](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-Product-Backlog)
