@@ -1,4 +1,3 @@
-
 ## User (`UserProfile`)
 
 | Responsibilities | Collaborators |
@@ -111,3 +110,12 @@ The code represents all three roles using `UserProfile.activeRole` and `UserProf
 | Persist and observe profiles, trusted devices, campsite listings, and result alerts. Supply data for owner listings and admin browsing. | `UserProfile`, `TrustedDevice`, `Campsite`, `AppNotification`, `ProfileRepository`, `CampsiteRepository`, `NotificationRepository` |
 | Load owner-scoped reservations and waitlists. Apply lottery edits, joins, leaves, and draw results to the stored records. | `LotteryRepository`, `Lottery`, `LotteryEditPolicy`, `WaitlistPolicy`, `LotteryDrawer`, `Reservation` |
 | Apply an authorized campsite removal. The Firestore implementation removes the listing and its nested records in a batch. | Admin, `CampsiteRepository`, `Campsite`, `Lottery`, `WaitlistEntry` |
+
+## Messaging (`Chat`, `ChatMessage`, and `ChatRules`) · Wow factor
+
+| Responsibilities | Collaborators |
+|---|---|
+| Hold one conversation between a campsite owner and a lottery entrant, with messages, announcements, and unread counts for each side. | `UserProfile`, `Lottery`, `ChatMessage`, `InboxRow` |
+| Decide who may send: the owner and selected entrants can message; other entrants who joined can only read the owner's notices. | `ChatRules`, `WaitlistEntry`, `ChatViewModel` |
+| Persist and observe chats and messages, and let admins review the message history. | `SocialRepository`, `FirestoreEventsStore`, `InboxViewModel`, `AdminLogsViewModel` |
+| Alert the user about new messages in the app and in the background. | `LocalNotifier`, `BackgroundSync`, `NotificationPrefs` |
