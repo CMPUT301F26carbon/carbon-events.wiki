@@ -47,3 +47,21 @@ Between lab meetings, the team coordinated through GitHub pull requests and revi
 ## Sprint 3: November 4 – November 10, 2026
 
 **Planning:** [Meeting 6: November 04, 2026](Meeting-Minutes-6:-November-04,-2026)
+
+The team planned the remaining 30 user stories for Project Part 4, 5 per member, each continuing the area of the app they owned in Sprint 2.
+
+| Assigned to | User stories planned |
+|---|---|
+| Ansh | US 01.01.02, US 01.01.03, US 01.11.01, US 01.13.01, US 03.11.01 |
+| Suvir | US 01.04.01, US 01.04.02, US 01.04.03, US 01.05.01, US 01.05.02 |
+| Vaibhav | US 01.06.01, US 01.06.02, US 01.07.01, US 01.07.02, US 02.04.07 |
+| Aditya | US 02.04.02, US 02.10.01, US 02.10.02, US 02.11.01, US 03.08.01 |
+| Rayner | US 01.08.01, US 01.10.01, US 02.07.03, US 02.08.01, US 02.12.01 |
+| Tausif | US 03.02.01, US 03.03.01, US 03.06.01, US 03.07.01, US 03.12.01 |
+
+Other tasks for this sprint:
+* All members: add intent tests for their Project Part 3 user stories and keep the file comments and KDoc up to date.
+* All members: update the UML, Product Backlog, UI mockups and storyboards as stories are completed.
+* All members: get the wow factor approved by our TA.
+
+**Review:** at the next lab meeting.
