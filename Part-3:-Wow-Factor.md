@@ -1,4 +1,4 @@
-***Our wow factor is an in-app messaging tool between campsite owners and entrants. The base user stories only ask for an owner to message a user who is reserving (US 02.12.01) and for an admin to review message logs (US 03.12.01). Our messaging tool goes beyond these stories with the features below. The wow factor still needs approval from our TA.***
+***Our wow factor is an in-app messaging tool between campsite owners and entrants. The base user stories only ask for an owner to message a user who is reserving (US 02.12.01) and for an admin to review message logs (US 03.12.01). Our messaging tool goes beyond these stories with the features below.***
 
 ## What it does
 
@@ -24,10 +24,24 @@
 * `Social.kt` (view)
 * `BackgroundSync`, `LocalNotifier` (background notifications)
 
-See [Part 3: CRC Cards](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-CRC-Cards) (Message card) and [Part 3: MVC Design](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-MVC-Design).
+See [Part 3: CRC Cards](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-CRC-Cards) (Messaging card) and [Part 3: MVC Design](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-MVC-Design).
 
 ## UI Mockups
 
-| Entrant chat | Owner chat | Owner inbox | Admin message log |
-|:-:|:-:|:-:|:-:|
-| <img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/prj_part-3/images/wow-factor/E-CHAT.png" width="160"> | <img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/prj_part-3/images/wow-factor/O-CHAT.png" width="160"> | <img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/prj_part-3/images/wow-factor/O-INBOX.png" width="160"> | <img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/prj_part-3/images/wow-factor/A-MESSAGES.png" width="160"> |
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/ui/entrant/E-CHAT.png" width="160" alt="E-CHAT"><br><b>Entrant chat</b><br><sub>Chat with the owner.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/ui/owner/O-CHAT.png" width="160" alt="O-CHAT"><br><b>Owner chat</b><br><sub>Owner messages a selected guest.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/ui/owner/O-INBOX.png" width="160" alt="O-INBOX"><br><b>Owner inbox</b><br><sub>All chats and sent notices.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/ui/admin/A-MESSAGES.png" width="160" alt="A-MESSAGES"><br><b>Admin message log</b><br><sub>Admins review messages.</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/ui/entrant/E-MESSAGES.png" width="160" alt="E-MESSAGES"><br><b>Entrant inbox</b><br><sub>Every chat with a host.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/ui/entrant/E-CHAT-NOTICE.png" width="160" alt="E-CHAT-NOTICE"><br><b>Notices only</b><br><sub>Not selected: read-only notices.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/ui/owner/O-CHAT-NOTICE.png" width="160" alt="O-CHAT-NOTICE"><br><b>Owner notices</b><br><sub>Notices until the guest is selected.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/ui/entrant/E-MESSAGE-BANNER.png" width="160" alt="E-MESSAGE-BANNER"><br><b>New message banner</b><br><sub>Drops in when a message arrives.</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/ui/owner/O-INBOX-UNREAD.png" width="160" alt="O-INBOX-UNREAD"><br><b>Unread counts</b><br><sub>Unread badge on each chat.</sub></td>
+</tr>
+</table>
