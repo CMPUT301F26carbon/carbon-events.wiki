@@ -37,6 +37,12 @@ Link to our [Project Problem Description](https://ualberta-cmput301.github.io/pr
      * [Create Wiki Home](https://github.com/CMPUT301F26carbon/carbon-events/wiki)
      * [Create Wiki Rules](https://github.com/CMPUT301F26carbon/carbon-events/wiki/1.-Rules)
 * Part 3:
+     * [Address TA Feedback](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-TA-Feedback-Addressed)
      * [Fix Product Backlogs](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-Product-Backlog)
-     * [Fix CRC Cards](https://github.com/CMPUT301F26carbon/carbon-events/wiki/https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-CRC-Cards)
-
+     * [Fix CRC Cards](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-CRC-Cards)
+     * [Fix Storyboard](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-Storyboard)
+     * [Fix UI Mockups](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-UI-Mockups)
+     * [Create MVC Design](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-MVC-Design)
+     * [Create UML Class Diagram](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-UML-Class-Diagram)
+     * [Create Sprint Planning and Reviews](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-Sprint-Planning-and-Reviews)
+     * [Create Wow Factor](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-Wow-Factor)
