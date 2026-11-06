@@ -1,6 +1,6 @@
 ## MVC Design
 
-The CRC cards below cover the [30 stories marked Yes for the halfway checkpoint](Part-3:-Product-Backlog). The cards use the app's Kotlin names and include separate cards for the three user roles. [Reviewed Kotlin source at `15f29a5`](https://github.com/CMPUT301F26carbon/carbon-events/tree/15f29a5cbf97053eb236f845d8dda1d37ab9bc4b/app/src/main/java/com/carbon/events)
+The CRC cards in the table below cover the [30 stories marked Yes for the halfway checkpoint](Part-3:-Product-Backlog). The cards use the app's Kotlin names and include separate cards for the three user roles. [Reviewed Kotlin source at `15f29a5`](https://github.com/CMPUT301F26carbon/carbon-events/tree/15f29a5cbf97053eb236f845d8dda1d37ab9bc4b/app/src/main/java/com/carbon/events)
 
 | MVC layer | Kotlin components |
 |---|---|
