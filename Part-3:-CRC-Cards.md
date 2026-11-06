@@ -1,159 +1,113 @@
-## User
+
+## User (`UserProfile`)
+
 | Responsibilities | Collaborators |
 |---|---|
-| Maintain the account’s profile, contact details, and profile photo. | Image, Database |
-| Associate the account with an authenticated session and trusted phones. | FirebaseConnectionService, Database |
-| Keep the active role and the set of roles the account may use. | Entrant, CampsiteOwner, Admin |
-| Set preferences for lottery results, booking updates, and other alerts. | NotificationService, Database |
+| Hold the user's name, email, and phone number. Persist contact changes submitted from the profile editor. | `EditProfileScreen`, `ProfileViewModel`, `ProfileValidator`, `ProfileRepository` |
+| Associate the signed-in account and trusted phone with its profile. Support the phone-only setup path. | `AccountFlow`, `AccountViewModel`, `AuthRepository`, `TrustedDevice`, `ProfileRepository` |
+| Hold the active role, admin privileges, and phone notification preferences. An admin profile can access all three roles. | `Role`, `NotificationPrefs`, Entrant, Campsite Owner, Admin |
 
-## Entrant
+The code represents all three roles using `UserProfile.activeRole` and `UserProfile.isAdmin`. The next three cards document their separate responsibilities and the Kotlin components that implement them.
+
+## Entrant (`Role.ENTRANT`)
+
 | Responsibilities | Collaborators |
 |---|---|
-| Discover campsites by searching, filtering, or opening a promotional QR code. | CampsiteSearch, Campsite, QRCode |
-| Join or leave an eligible lottery and view its outcome. | Lottery, WaitingList, Notification |
-| Accept campsite rules and reserve available dates after being selected, or decline the spot. | Lottery, Reservation, Campsite, Database |
-| View booking history, cancel an eligible reservation, and rate a campsite after a stay. | Reservation, Rating, Database |
-| Contact the owner when eligible and view their announcements. | CampsiteOwner, Message, WaitingList |
+| Search for campsites, see listing summaries, and open a listing from a result or promotional QR code. | `EntrantShell`, `SearchViewModel`, `CampsiteSearch`, `Campsite`, `ScanScreen`, `QrCodes` |
+| Join an active lottery from campsite details or leave its waitlist when allowed. | `UserProfile`, `CampsiteDetailsScreen`, `CampsiteDetailsViewModel`, `Lottery`, `WaitlistEntry`, `LotteryRepository` |
+| Receive a win or loss result and see it in the notification inbox. | `AppNotification`, `NotificationsScreen`, `NotificationsViewModel`, `LocalNotifier` |
 
-## CampsiteOwner
+## Campsite Owner (`Role.OWNER`)
+
 | Responsibilities | Collaborators |
 |---|---|
-| Register and maintain owned campsites, including availability, amenities, photos, and promotional codes. | User, Campsite, Image, QRCode, Database |
-| Publish a lottery and request changes to its registration dates, booking dates, winner count, or waitlist cap. | User, Campsite, Lottery, LotteryService, Database |
-| Inspect a lottery’s waitlist and draw results. | Lottery, WaitingList, LotteryService |
-| View booked dates and active or past stays, and manage reservations for owned campsites. | Campsite, Reservation, Database |
-| Send announcements to entrants and exchange messages with eligible guests. | WaitingList, NotificationService, Message |
+| Register a campsite, supply its listing details, and view or edit owned listings. | `UserProfile`, `OwnerShell`, `CampsiteFormViewModel`, `OwnerCampsitesViewModel`, `ManageCampsiteViewModel`, `CampsiteRepository` |
+| View the promotional QR code for a registered campsite. | `Campsite`, `PublishedScreen`, `ManageCampsiteScreen`, `QrCodes` |
+| Publish a lottery with registration dates, booking dates, and a winner count. Submit edits to an existing lottery for an owned campsite. | `UserProfile` (owner identity), `Campsite`, `Lottery`, `CreateLotteryViewModel`, `LotteryRepository`, `FirestoreEventsStore` |
+| Inspect the waitlist, booked dates, and active and past stays for owned campsites. | `WaitlistViewModel`, `WaitlistEntry`, `OwnerBookingsViewModel`, `Reservation`, `LotteryRepository` |
 
-## Admin
+## Admin (`Role.ADMIN` and `UserProfile.isAdmin`)
+
 | Responsibilities | Collaborators |
 |---|---|
-| Browse campsite listings, entrant and owner profiles, and uploaded images. | Campsite, User, Image, Database |
-| Moderate listings, profiles, and images. When an owner is removed, apply the corresponding cleanup to their listings and dependent records. | User, CampsiteOwner, Campsite, Lottery, Image, Database |
-| Review notification and message history for moderation. | Notification, Message, Database |
-| Choose an authorized role when acting as an entrant or campsite owner. | User, Entrant, CampsiteOwner |
+| Browse registered campsites and entrant and owner profiles. | `AdminShell`, `AdminCampsitesViewModel`, `AdminProfilesViewModel`, `CampsiteRepository`, `ProfileRepository` |
+| Confirm removal of a registered campsite and display the outcome. | `UserProfile` (admin privileges), `AdminCampsiteScreen`, `AdminCampsiteViewModel`, `CampsiteRepository`, `FirestoreEventsStore` |
 
-## Campsite
+## Campsite (`Campsite`)
+
 | Responsibilities | Collaborators |
 |---|---|
-| Hold listing details, map location, occupancy, price, amenities, tags, policies, and a reference to the owner. | CampsiteOwner, Image |
-| Supply listing details and rating information to discovery screens. | CampsiteSearch, Rating |
-| Supply availability and campsite details for lotteries and stays. | Lottery, Reservation |
-| Supply the listing identifier used by the promotional code. | QRCode |
+| Hold the owner ID, name, location, amenities, maximum occupancy, map coordinates, optional image, tags, and rating summary. | `UserProfile`, `CampsiteRepository`, `CampsiteFormViewModel` |
+| Supply listing data for summaries and detail views, and the ID used in the promotional link. | `CampsiteListCard`, `CampsiteDetailsScreen`, `QrCodes` |
+| Associate a listing with the lotteries and reservations used for its waitlist and booked dates. | `Lottery`, `Reservation`, `LotteryRepository` |
 
-## CampsiteSearch
+## Campsite Search (`CampsiteSearch`)
+
 | Responsibilities | Collaborators |
 |---|---|
-| Match listings by keyword and apply selected location, date, and guest filters. | Campsite, Lottery, Database |
-| Present matching campsite summaries and open the selected listing. | Entrant, Campsite |
+| Match listings against the entrant's search terms. Supply matching listings for the search screen to display. | `Campsite`, `SearchViewModel`, `SearchScreen` |
 
-## Lottery
+## Promotional QR Code (`QrCodes`)
+
 | Responsibilities | Collaborators |
 |---|---|
-| Hold the campsite association, owner, registration and booking periods, winner count, cap, and draw status. | Campsite, CampsiteOwner, WaitingList |
-| Provide the current state used to validate joins, edits, draws, and reservations. | WaitingList, LotteryService, Reservation |
-| Accept a permitted owner edit and persist the updated settings under the existing lottery ID. | CampsiteOwner, User, LotteryService, Database |
-| Record the outcome of the draw and support offering a released spot to another entrant. | LotteryService, WaitingList, Reservation |
+| Build the promotional link using the campsite ID and pass its payload to the QR renderer. | `Campsite`, `QrCodeImage`, `PublishedScreen`, `ManageCampsiteScreen` |
+| Extract the campsite ID from a recognized QR payload so the app can open its detail screen. | `ScanScreen`, `EntrantShell`, `CampsiteDetailsScreen` |
 
-## WaitingList
+## Lottery (`Lottery`)
+
 | Responsibilities | Collaborators |
 |---|---|
-| Track one entry per entrant and apply the registration window and capacity rules when entries change. | Entrant, Lottery, Database |
-| Give the owner the entries and their current statuses. | CampsiteOwner, Database |
-| Supply eligible entries for the draw and retain selection, decline, and booking status. | LotteryService, Reservation |
+| Hold the campsite and owner IDs, registration and booking periods, winner count, waitlist cap if set, and draw status. Determine whether registration is open or a draw is due. | `Campsite`, `UserProfile` (owner), `WaitlistEntry`, `LotteryDrawer` |
+| Supply the settings for an owner edit (US 02.04.06). The signed-in owner submits changes through `CreateLotteryViewModel`. The database rereads the current lottery, checks the edit, and saves permitted fields under the same ID. Firestore rules authorize the owner or an admin to edit the settings. | `UserProfile` (owner identity), `CreateLotteryViewModel`, `LotteryValidator`, `LotteryEditPolicy`, `LotteryRepository`, `FirestoreEventsStore` |
 
-## Reservation
+## Waiting List (`WaitlistEntry` and `WaitlistPolicy`)
+
 | Responsibilities | Collaborators |
 |---|---|
-| Record the selected entrant, campsite, stay dates, party size, and acceptance of campsite rules. | Entrant, Campsite, Lottery, WaitingList |
-| Check that the selected dates can be booked and persist the reservation. | Lottery, WaitingList, Database |
-| Show active and past stays, handle cancellation or rejection, and supply booking details for CSV export. | Entrant, CampsiteOwner, Database |
-| Make a released spot available again and generate the applicable booking update. | LotteryService, NotificationService |
+| Record each entrant's membership and result. Check the registration window, duplicate membership, and optional capacity when processing joins and leaves. | `UserProfile`, `Lottery`, `CampsiteDetailsViewModel`, `LotteryRepository` |
+| Supply the owner with current waitlist entries and the draw helper with eligible entries. | `WaitlistViewModel`, `LotteryRepository`, `LotteryDrawer` |
 
-## Notification
+## Lottery Service (`LotteryDrawer`, `DrawScheduler`, and `BackgroundSync`)
+
 | Responsibilities | Collaborators |
 |---|---|
-| Represent an alert with a recipient, type, message, timestamp, and read status. | User, NotificationService |
-| Carry the campsite or lottery reference needed to open the relevant screen. | Campsite, Lottery |
-| Support the in-app inbox and the admin’s notification log. | Admin, Database |
+| Have `LotteryDrawer` select winners and prepare updated entries and a win or loss notification for each entrant. | `Lottery`, `WaitlistEntry`, `DrawResult`, `AppNotification` |
+| Use `DrawScheduler` while the app is running and `BackgroundSyncWorker` for periodic Firebase checks to request due draws on an eligible owner's or admin's device. | `Clock`, `UserProfile`, `LotteryRepository` |
+| Recheck whether a draw is still due before saving. The Firestore transaction commits the draw status, entry results, and notifications together. | `LotteryRepository`, `FirestoreEventsStore`, `LotteryDrawer` |
 
-## Message
+## Reservation (`Reservation`)
+
 | Responsibilities | Collaborators |
 |---|---|
-| Store the sender, conversation, message text, and send time. | Entrant, CampsiteOwner, Database |
-| Associate conversations with a campsite and entrant, and check lottery eligibility when sending replies. | Campsite, WaitingList, Database |
-| Distinguish an owner’s announcement from a conversation reply and retain history for moderation. | CampsiteOwner, NotificationService, Admin, Database |
+| Supply the campsite, guest, and stay dates for the owner's booking calendar and reservation list. | `Campsite`, `WaitlistEntry`, `LotteryRepository`, `OwnerBookingsViewModel` |
+| Distinguish active and past stays using the checkout date. | `OwnerBookingsViewModel`, `OwnerBookingsScreen` |
 
-## Rating
+## Notification (`AppNotification`)
+
 | Responsibilities | Collaborators |
 |---|---|
-| Record an eligible entrant’s star rating for a campsite after a stay. | Entrant, Reservation, Campsite, Database |
-| Supply the values used to display the campsite’s aggregate rating. | Campsite, Database |
+| Hold the recipient, win or loss type, text, timestamp, read status, and linked campsite. | `UserProfile`, `LotteryDrawer`, `NotificationRepository` |
+| Supply the stored results shown in the in-app inbox. | `NotificationRepository`, `NotificationsViewModel`, `NotificationsScreen` |
 
-## Image
+## Notification Service (`LocalNotifier` and `BackgroundSync`)
+
 | Responsibilities | Collaborators |
 |---|---|
-| Supply the image used by a profile or campsite promotion. | User, Campsite, Database |
-| Associate the image with the record an authorized user can update or an admin can remove. | User, CampsiteOwner, Admin, Database |
+| Read stored result alerts in the foreground or during a background check. Apply the user's phone notification preferences and Android permission before posting. | `NotificationEffect`, `BackgroundSyncWorker`, `NotificationRepository`, `UserProfile`, `NotificationPrefs` |
+| Track which unread alerts have already been shown on the phone to avoid repeat alerts. | `AppNotification`, Android notification manager |
 
-## QRCode
+## Firebase Connection (`AppContainer` and `FirebaseAuthStore`)
+
 | Responsibilities | Collaborators |
 |---|---|
-| Encode the campsite identifier in a promotional link. | Campsite, CampsiteOwner |
-| Validate a scanned link and resolve it to the campsite details. | Entrant, Campsite, Database |
+| Initialize or reuse Firebase and supply the app's authentication and data implementations. Use the in-memory implementations for builds without Firebase configuration. | `FirebaseAuthStore`, `FirestoreEventsStore`, `InMemoryAuth`, `InMemoryEventsStore` |
+| Supply Firebase-backed authentication, including a phone-only session through anonymous sign-in. | `AuthRepository`, `AccountViewModel`, `AuthAccount` |
 
-## LotteryService
+## Database (`FirestoreEventsStore` and `InMemoryEventsStore`)
+
 | Responsibilities | Collaborators |
 |---|---|
-| Validate proposed registration and booking periods, winner count, and waitlist cap. Check edits against the latest lottery state. | CampsiteOwner, Lottery, WaitingList, Database |
-| Check when draws are due, select winners from eligible entries, and prepare results. | Lottery, WaitingList |
-| Commit the draw, entry updates, and result alerts together. Recheck that the draw is still due before committing. | Lottery, WaitingList, NotificationService, Database |
-| Offer released spots to eligible entrants when the lottery allows it. | Reservation, WaitingList, NotificationService, Database |
-
-## NotificationService
-| Responsibilities | Collaborators |
-|---|---|
-| Turn lottery outcomes, reservation events, and announcements into alerts for the appropriate recipients. | LotteryService, Reservation, CampsiteOwner, WaitingList, Notification |
-| Store and retrieve alerts for the inbox and moderation logs. | Notification, Admin, Database |
-| Apply notification preferences and Android permission when posting phone alerts. Check for new alerts while the app runs and during scheduled background work. | User, Notification, Message, Database |
-
-## FirebaseConnectionService
-| Responsibilities | Collaborators |
-|---|---|
-| Initialize Firebase Authentication and Firestore when the build has Firebase configuration. | User, Database |
-| Provide authenticated sessions for phone-only and email/password accounts. | User, Database |
-| Supply an in-memory store when running the offline build or tests. | Database |
-
-## Database
-| Responsibilities | Collaborators |
-|---|---|
-| Persist profiles and trusted-device links, and provide profile data for the signed-in account. | User, FirebaseConnectionService |
-| Query listings, waitlists, and bookings scoped to the relevant owner, entrant, or campsite. | Campsite, CampsiteSearch, CampsiteOwner, Lottery, WaitingList, Reservation |
-| Apply permitted lottery updates and commit draw and booking changes consistently. | CampsiteOwner, Lottery, LotteryService, WaitingList, Reservation |
-| Store and observe alerts, messages, ratings, and image data. | NotificationService, Notification, Message, Rating, Image |
-| Provide moderation queries and apply authorized removals and dependent-record cleanup. | Admin, User, Campsite, Lottery, Image |
-
-<!--
-Reference notes for wiki editors
-
-## Example — the owner edits a lottery (US 02.04.06)
-
-1. The **CampsiteOwner** opens an existing **Lottery** for a campsite they own. Their authenticated **User** supplies the owner identity.
-2. The owner changes the dates or settings. **LotteryService** validates the input and checks the proposed edit against the current lottery state.
-3. **Database** rereads the lottery in a transaction, applies the edit policy to that version, and saves the allowed fields under the existing ID. Firestore rules enforce ownership or admin permission.
-4. The owner sees the saved settings or an explanation of why the update was rejected.
-
-## How the cards map to the Kotlin project
-
-| CRC card | Kotlin implementation |
-|---|---|
-| User | `UserProfile`, `AuthAccount`, `TrustedDevice`, and `ProfileViewModel` |
-| Entrant, CampsiteOwner, Admin | Separate role responsibilities implemented with `UserProfile.activeRole`, `isAdmin`, and the entrant, owner, and admin screens and view models. A shared profile allows an admin to use another role with the same account. |
-| LotteryService | `LotteryValidator` and `LotteryEditPolicy` validate changes. `LotteryDrawer` selects winners, `DrawScheduler` and `BackgroundSync` trigger due work, and `LotteryRepository` saves changes. |
-| Notification and NotificationService | `AppNotification`, `NotificationPrefs`, `NotificationRepository`, `LocalNotifier`, and `BackgroundSync` |
-| FirebaseConnectionService and Database | `AppContainer` configures the app’s dependencies. `FirebaseAuthStore` supplies authentication. Repository interfaces are backed by `FirestoreEventsStore` or `InMemoryEventsStore`. |
-| WaitingList, Message, Image, QRCode | `WaitlistEntry` and `WaitlistPolicy`, `Chat` and `ChatMessage`, campsite and profile image fields, and `QrCodes` and `PromoLinks`, respectively. |
-
-Background draws depend on an eligible signed-in owner or admin device running scheduled work. The cards describe responsibilities across the product backlog. The halfway backlog records which stories are selected for the checkpoint.
-
-[Part 3 backlog](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-Product-Backlog) · [Kotlin source reviewed](https://github.com/CMPUT301F26carbon/carbon-events/tree/9caee08/app/src/main/java/com/carbon/events) · [Lottery edit issue](https://github.com/CMPUT301F26carbon/carbon-events/issues/38)
--->
+| Persist and observe profiles, trusted devices, campsite listings, and result alerts. Supply data for owner listings and admin browsing. | `UserProfile`, `TrustedDevice`, `Campsite`, `AppNotification`, `ProfileRepository`, `CampsiteRepository`, `NotificationRepository` |
+| Load owner-scoped reservations and waitlists. Apply lottery edits, joins, leaves, and draw results to the stored records. | `LotteryRepository`, `Lottery`, `LotteryEditPolicy`, `WaitlistPolicy`, `LotteryDrawer`, `Reservation` |
+| Apply an authorized campsite removal. The Firestore implementation removes the listing and its nested records in a batch. | Admin, `CampsiteRepository`, `Campsite`, `Lottery`, `WaitlistEntry` |
