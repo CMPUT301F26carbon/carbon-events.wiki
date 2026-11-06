@@ -1,6 +1,6 @@
 ## MVC Design
 
-The CRC cards in the table below cover the [30 stories marked Yes for the halfway checkpoint](Part-3:-Product-Backlog). The cards use the app's Kotlin names and include separate cards for the three user roles.
+The table below maps the app's Kotlin classes to the Model, View, and Controller layers for the [30 stories marked Yes for the halfway checkpoint](Part-3:-Product-Backlog). The same names are used in [Part 3: CRC Cards](Part-3:-CRC-Cards), which has separate cards for the three user roles.
 
 | MVC layer | Kotlin components |
 |---|---|
