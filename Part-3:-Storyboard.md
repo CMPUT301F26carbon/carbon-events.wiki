@@ -14,38 +14,38 @@
 
 ## Launch Storyboard
 
-![Launch](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/storyboard/0-launch.png)
+![Launch](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part3/storyboard/0-launch.png)
 
 ## Entrant Storyboard
 
-![Navigation and Discovery](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/storyboard/A1-navigation-discovery.png)
+![Navigation and Discovery](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part3/storyboard/A1-navigation-discovery.png)
 
-![Filters](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/storyboard/A1F-filters.png)
+![Filters](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part3/storyboard/A1F-filters.png)
 
-![Lottery Participation](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/storyboard/A2-lottery-participation.png)
+![Lottery Participation](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part3/storyboard/A2-lottery-participation.png)
 
-![Winning Reservation](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/storyboard/A3-winning-reservation.png)
+![Winning Reservation](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part3/storyboard/A3-winning-reservation.png)
 
-![Reservations and Ratings](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/storyboard/A4-reservations-ratings.png)
+![Reservations and Ratings](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part3/storyboard/A4-reservations-ratings.png)
 
-![Profile and Settings](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/storyboard/A5-profile-settings.png)
+![Profile and Settings](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part3/storyboard/A5-profile-settings.png)
 
 ## Owner Storyboard
 
-![Register Campsite](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/storyboard/B1A-register-campsite.png)
+![Register Campsite](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part3/storyboard/B1A-register-campsite.png)
 
-![Publish, View, and Edit](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/storyboard/B1B-publish-view-edit.png)
+![Publish, View, and Edit](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part3/storyboard/B1B-publish-view-edit.png)
 
-![Lottery Management](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/storyboard/B2-lottery-management.png)
+![Lottery Management](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part3/storyboard/B2-lottery-management.png)
 
-![Reservations and Communication](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/storyboard/B3-reservations-communication.png)
+![Reservations and Communication](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part3/storyboard/B3-reservations-communication.png)
 
 ## Administrator Storyboard
 
-![Admin Campsites](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/storyboard/C1-admin-campsites.png)
+![Admin Campsites](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part3/storyboard/C1-admin-campsites.png)
 
-![Admin Profiles](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/storyboard/C2-admin-profiles.png)
+![Admin Profiles](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part3/storyboard/C2-admin-profiles.png)
 
-![Admin Images](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/storyboard/C3-admin-images.png)
+![Admin Images](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part3/storyboard/C3-admin-images.png)
 
-![Admin Logs and Roles](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/docs/wiki/part3/storyboard/C4-admin-logs-roles.png)
+![Admin Logs and Roles](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part3/storyboard/C4-admin-logs-roles.png)
