@@ -3,7 +3,7 @@
 
 *The six stories added to the halfway scope brought the Part 3 checkpoint to 30 of the original 60 stories. Those six stories were US 02.04.04, US 02.04.06, US 02.06.01, US 02.07.01, US 02.07.02, and US 03.05.01.*
 
-*🔵 identifies the six stories added for Part 4. Their points and risk ratings are estimates. [Course project description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)*
+*🔵 identifies the six stories added for Part 4. Their points and risk ratings are estimates.
 
 ## Entrant
 
