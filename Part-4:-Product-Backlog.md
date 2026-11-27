@@ -1,4 +1,4 @@
-```markdown
+
 ***Story points use the scale 1, 2, 3, 5, 8, where a higher number means more work. Risk is Low, Medium, or High. Stories marked **Yes** in the Halfway column were released for the Part 3 checkpoint. All 66 stories are marked **Done** for Part 4.***
 
 *The six stories added to the halfway scope brought the Part 3 checkpoint to 30 of the original 60 stories. Those six stories were US 02.04.04, US 02.04.06, US 02.06.01, US 02.07.01, US 02.07.02, and US 03.05.01.*
@@ -85,4 +85,3 @@
 | US 03.10.01 | 🔵 As an admin, I want to take down written campsite reviews that breach app policy. | 3 | Medium | | **Done** |
 | US 03.11.01 | As an admin, I should be able to be a campsite owner and/or entrant with my admin profile. | 3 | Medium | | **Done** |
 | US 03.12.01 | As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. | 3 | Medium | | **Done** |
-```
