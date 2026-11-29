@@ -26,10 +26,10 @@ These stories cover sending reservation messages in either direction and reviewi
 
 ## Classes involved
 
-- **Model.** In `SocialData.kt`, `Chat` and `ChatMessage` represent the conversation and its messages. `ChatRules` determines reply eligibility, `ChatReactions` handles reaction choices and counts, and `InboxRow` represents a conversation or app update in the notification list.
-- **Data.** `SocialRepository` defines the messaging operations. `FirestoreEventsStore` observes conversations and saves messages, photos, reactions, and announcements. `FirestoreMapping.kt` maps Firestore documents to app models.
-- **Controller.** `ChatViewModel` handles conversation state, sending, and reactions. `InboxViewModel` loads chats and sent announcements, `NotifyViewModel` handles waitlist announcements, and `AdminLogsViewModel` loads the logs.
-- **View.** `Chat.kt` renders the conversation and composer. `ChatPhotos.kt` and `ChatReactionViews.kt` provide the photo and reaction controls. `Social.kt` contains the inbox, `NotifyWaitlist.kt` contains the owner’s announcement screen, and `Moderation.kt` contains the administrator’s log screens.
-- **Notifications.** `NewMessageBannerHost` in `Social.kt` shows in-app alerts. `BackgroundSyncWorker` and `BackgroundSync` check for unread messages in the background, and `LocalNotifier` posts Android notifications.
+- `Chat`, `ChatMessage`, `ChatRules`, `ChatReactions`, `InboxRow` (model)
+- `SocialRepository`, `FirestoreEventsStore` (data)
+- `ChatViewModel`, `InboxViewModel`, `NotifyViewModel`, `AdminLogsViewModel` (controller)
+- `Chat.kt`, `ChatPhotos.kt`, `ChatReactionViews.kt`, `Social.kt`, `NotifyWaitlist.kt`, `Moderation.kt` (view)
+- `NewMessageBannerHost`, `BackgroundSync`, `LocalNotifier` (notifications)
 
 ## UI Mockups
