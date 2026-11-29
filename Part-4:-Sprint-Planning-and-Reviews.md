@@ -60,5 +60,5 @@ Other tasks for this sprint:
 * Add regression tests for the bugs found during integration and rerun the relevant unit, intent, and Firebase emulator tests.
 * Update the backlog, UML, CRC cards, UI mockups, and storyboards to reflect the final app.
 * Document the photo and emoji reaction features added in response to the TA’s messaging feedback.
+* Practice for the app presentation
 
-**Review:** At the next lab meeting. Review notes are pending.
