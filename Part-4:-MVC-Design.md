@@ -1,1 +1,11 @@
-X
+## MVC Design
+
+The table below maps the Kotlin components in Events to the Model, View, and Controller layers for the 66 user stories in the [Part 4 Product Backlog](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-4:-Product-Backlog). It covers the entrant, campsite owner, and administrator roles, including our enhanced messaging.
+
+| MVC layer | Kotlin components |
+|---|---|
+| **Model** | `UserProfile`, `Campsite`, `Lottery`, `Reservation`, `Rating`, `AppNotification`, `Chat`, and `ChatMessage` hold application data. `CampsiteFilter`, `ProfileValidator`, `BookingPolicy`, `LotteryDrawer`, `LotteryInvites`, `RatingPolicy`, `ChatRules`, and `ChatReactions` implement rules, validation, and calculations. Repositories such as `ProfileRepository`, `LotteryRepository`, and `SocialRepository` expose data operations. `FirestoreEventsStore` and `InMemoryEventsStore` store data and publish changes. |
+| **View** | Compose functions display state and forward user actions. Examples include `SearchScreen`, `EditProfileScreen`, `ReservationScreen`, `CreateLotteryScreen`, `OwnerBookingsScreen`, `NotifyWaitlistScreen`, `AdminCampsiteScreen`, `AdminImagesScreen`, and `AdminLogsScreen`. `ChatScreen` displays messages with text, emojis, photos, and reactions. |
+| **Controller** | Android `ViewModel` classes such as `SearchViewModel`, `ProfileViewModel`, `BookDatesViewModel`, `CreateLotteryViewModel`, `AdminCampsiteViewModel`, `AdminLogsViewModel`, and `ChatViewModel` handle screen events and call Model operations. Navigation callbacks in `EntrantShell`, `OwnerShell`, and `AdminShell` handle screen changes. `DrawScheduler` runs due draws while the app is open, and `BackgroundSyncWorker` handles scheduled draws and notification checks. |
+
+Screens forward user actions to their controllers, which call Model operations. Compose redraws as screen state or observed repository data changes. `MainActivity` initializes `AppContainer`, which supplies the repositories. `NewMessageBannerHost` shows incoming message alerts inside Events, and `LocalNotifier` posts Android notifications.
