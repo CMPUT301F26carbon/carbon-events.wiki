@@ -20,7 +20,7 @@ Other tasks for this sprint:
 * All members: update the UML, Product Backlog, UI mockups and storyboards as stories are completed.
 * All members: get the wow factor approved by our TA.
 
-**Review:** at the next lab meeting.
+**Review:** [Meeting 8: November 25, 2026](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-8:-November-25,-2026)
 
 ## Sprint 5: November 25 – December 1, 2026
 
