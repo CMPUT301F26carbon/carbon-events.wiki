@@ -22,8 +22,6 @@
 - **US 02.12.01**: As a campsite owner, I want to message a user who is reserving my campsite.
 - **US 03.12.01**: As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite.
 
-See [Part 4: CRC Cards](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-4:-CRC-Cards) (Messaging card) and [Part 4: MVC Design](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-4:-MVC-Design).
-
 ## Classes involved
 
 - `Chat`, `ChatMessage`, `ChatRules`, `ChatReactions`, `InboxRow` (model)
@@ -31,5 +29,7 @@ See [Part 4: CRC Cards](https://github.com/CMPUT301F26carbon/carbon-events/wiki/
 - `ChatViewModel`, `InboxViewModel`, `NotifyViewModel`, `AdminLogsViewModel` (controller)
 - `Chat.kt`, `ChatPhotos.kt`, `ChatReactionViews.kt`, `Social.kt`, `NotifyWaitlist.kt`, `Moderation.kt` (view)
 - `NewMessageBannerHost`, `BackgroundSync`, `LocalNotifier` (notifications)
+
+See [Part 4: CRC Cards](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-4:-CRC-Cards) (Messaging card) and [Part 4: MVC Design](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-4:-MVC-Design).
 
 ## UI Mockups
