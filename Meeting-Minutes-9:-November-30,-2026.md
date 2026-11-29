@@ -1,4 +1,3 @@
-```markdown
 ## Agenda
 
 Monday, November 30, 2026 — [Project Part 4](https://ualberta-cmput301.github.io/projects/project_part4.html), Sprint 5 review and final presentation preparation. We will review the six new user stories, check the fixes discussed at Meeting 8, and confirm the remaining wiki and demo tasks. The updates below are prepared from [Meeting Minutes 8](Meeting-Minutes-8:-November-25,-2026) and the [Part 4 sprint plan](Part-4:-Sprint-Planning-and-Reviews).
@@ -89,4 +88,3 @@ Monday, November 30, 2026 — [Project Part 4](https://ualberta-cmput301.github.
 * **All members:** Rerun the relevant tests after fixes and record any issues that remain open.
 * **All members:** Finish the remaining wiki pages and check their links from Home.
 * **All members:** Rehearse the live presentation, agree on who presents each part, and time the full run.
-```
