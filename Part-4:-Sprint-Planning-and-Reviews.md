@@ -19,3 +19,8 @@ Other tasks for this sprint:
 * All members: get the wow factor approved by our TA.
 
 **Review:** at the next lab meeting.
+
+## Sprint 5: November 25 – December 1, 2026
+
+**Planning:** [Meeting 8: November 25, 2026](Meeting-Minutes-8:-November-25,-2026)
+
