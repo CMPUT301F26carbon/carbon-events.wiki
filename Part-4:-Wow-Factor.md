@@ -18,9 +18,9 @@ Our Wow Factor in Events is an enhanced in-app messaging system for campsite own
 
 ## User stories it builds on
 
-- **US 01.14.01** — As an entrant, I want to message the campsite owner for a reservation that I have.
-- **US 02.12.01** — As a campsite owner, I want to message a user who is reserving my campsite.
-- **US 03.12.01** — As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite.
+- **US 01.14.01**: As an entrant, I want to message the campsite owner for a reservation that I have.
+- **US 02.12.01**: As a campsite owner, I want to message a user who is reserving my campsite.
+- **US 03.12.01**: As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite.
 
 These stories cover sending reservation messages in either direction and reviewing message logs. The Wow Factor adds live conversation updates, reactions, emoji and photo messages, and in-app alerts for incoming replies. Owner waitlist notices and sent history support US 02.10.01 and US 02.10.02, and the phone notification preference supports US 01.10.01.
 
