@@ -1,4 +1,4 @@
-```markdown
+
 ***These are the weekly sprints for Project Part 4, continuing the sprint numbering from [Part 3: Sprint Planning and Reviews](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-Sprint-Planning-and-Reviews). Each sprint runs from one lab meeting to the next. The planning tables record who owns each story, and the reviews summarize progress and follow-up work. Full notes are in the linked meeting minutes.***
 
 ## Sprint 4: November 18 – November 24, 2026
@@ -62,4 +62,3 @@ Other tasks for this sprint:
 * Document the photo and emoji reaction features added in response to the TA’s messaging feedback.
 
 **Review:** At the next lab meeting. Review notes are pending.
-```
