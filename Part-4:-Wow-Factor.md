@@ -1,4 +1,4 @@
-Our Wow Factor in Events is an enhanced in-app messaging system for campsite owners and entrants. Building on the reservation conversations introduced in Part 3, participants can exchange messages in real time, react with emojis, send emojis and photos, and see new-message alerts while using the app. This helps owners and entrants coordinate check-in, share directions, and acknowledge changes to their plans in the same conversation.
+***Our Wow Factor in Events is an enhanced in-app messaging system for campsite owners and entrants. Building on the reservation conversations introduced in Part 3, participants can exchange messages in real time, react with emojis, send emojis and photos, and see new-message alerts while using the app. This helps owners and entrants coordinate check-in, share directions, and acknowledge changes to their plans in the same conversation.***
 
 ## What it does
 
@@ -22,7 +22,7 @@ Our Wow Factor in Events is an enhanced in-app messaging system for campsite own
 - **US 02.12.01**: As a campsite owner, I want to message a user who is reserving my campsite.
 - **US 03.12.01**: As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite.
 
-These stories cover sending reservation messages in either direction and reviewing message logs. The Wow Factor adds live conversation updates, reactions, emoji and photo messages, and in-app alerts for incoming replies. Owner waitlist notices and sent history support US 02.10.01 and US 02.10.02, and the phone notification preference supports US 01.10.01.
+These stories cover sending reservation messages in either direction and reviewing message logs. The Wow Factor adds live conversation updates, reactions, emoji and photo messages, and in-app alerts for incoming replies.
 
 ## Classes involved
 
