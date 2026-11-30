@@ -38,63 +38,63 @@ The following mockups show the Part 4 messaging enhancements from the entrant an
 
 ### Entrant messaging
 
-<table>
+<table width="100%">
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-MESSAGES.png" width="160" alt="Messages"><br><b>Messages</b><br><sub>Entrant inbox showing conversations and unread counts.</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-CHAT-PICK.png" width="160" alt="Choose a campsite owner"><br><b>Choose a campsite owner</b><br><sub>Select an owner to message in a multi-campsite lottery.</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-CHAT.png" width="160" alt="Chat with owner"><br><b>Chat with owner</b><br><sub>Two-way conversation for an eligible entrant.</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-CHAT-KB.png" width="160" alt="Compose a message"><br><b>Compose a message</b><br><sub>Entrant typing a reply.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-MESSAGES.png" width="160" alt="Messages"><br><b>Messages</b><br><sub>View conversations and unread counts.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-CHAT-PICK.png" width="160" alt="Choose an owner"><br><b>Choose an owner</b><br><sub>Choose an owner in a shared lottery.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-CHAT.png" width="160" alt="Chat with owner"><br><b>Chat with owner</b><br><sub>Two-way chat for eligible entrants.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-CHAT-KB.png" width="160" alt="Compose a message"><br><b>Compose a message</b><br><sub>Type and send a reply to the owner.</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-CHAT-NOTICE.png" width="160" alt="Notices only"><br><b>Notices only</b><br><sub>Read owner announcements when replies are unavailable.</sub></td>
-<td></td>
-<td></td>
-<td></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-CHAT-NOTICE.png" width="160" alt="Notices only"><br><b>Notices only</b><br><sub>Read owner announcements when replies are unavailable.</sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
 </tr>
 </table>
 
 ### Campsite owner messaging
 
-<table>
+<table width="100%">
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/owner/O-INBOX.png" width="160" alt="Owner inbox"><br><b>Owner inbox</b><br><sub>View guest conversations and sent announcements.</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/owner/O-INBOX-UNREAD.png" width="160" alt="Unread messages"><br><b>Unread messages</b><br><sub>Unread counts on guest conversations.</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/owner/O-INBOX-EMPTY.png" width="160" alt="Empty inbox"><br><b>Empty inbox</b><br><sub>No conversations to display yet.</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/owner/O-INBOX-SENT.png" width="160" alt="Sent announcements"><br><b>Sent announcements</b><br><sub>Review announcements sent to lottery entrants.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/owner/O-INBOX.png" width="160" alt="Owner inbox"><br><b>Owner inbox</b><br><sub>View guest conversations and sent announcements.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/owner/O-INBOX-UNREAD.png" width="160" alt="Unread messages"><br><b>Unread messages</b><br><sub>Unread counts on guest conversations.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/owner/O-INBOX-EMPTY.png" width="160" alt="Empty inbox"><br><b>Empty inbox</b><br><sub>No conversations to display yet.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/owner/O-INBOX-SENT.png" width="160" alt="Sent announcements"><br><b>Sent announcements</b><br><sub>Review announcements sent to lottery entrants.</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/owner/O-CHAT.png" width="160" alt="Chat with entrant"><br><b>Chat with entrant</b><br><sub>Owner side of an eligible conversation.</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/owner/O-CHAT-KB.png" width="160" alt="Compose a reply"><br><b>Compose a reply</b><br><sub>Owner typing a message to an entrant.</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/owner/O-CHAT-NOTICE.png" width="160" alt="Notices only"><br><b>Notices only</b><br><sub>Announcement history before two-way replies are available.</sub></td>
-<td></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/owner/O-CHAT.png" width="160" alt="Chat with entrant"><br><b>Chat with entrant</b><br><sub>Owner side of an eligible conversation.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/owner/O-CHAT-KB.png" width="160" alt="Compose a reply"><br><b>Compose a reply</b><br><sub>Owner typing a message to an entrant.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/owner/O-CHAT-NOTICE.png" width="160" alt="Notices only"><br><b>Notices only</b><br><sub>Announcement history before two-way replies are available.</sub></td>
+<td width="25%"></td>
 </tr>
 </table>
 
 ### Photo and emoji messages & reactions
 
-<table>
+<table width="100%">
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-CHAT-REACT.png" width="160" alt="Reaction picker"><br><b>Reaction picker</b><br><sub>Long-press a message to choose an emoji reaction.</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-CHAT-REACTED.png" width="160" alt="Photos, emojis and reactions"><br><b>Photos, emojis and reactions</b><br><sub>Conversation showing a photo, an emoji message and reactions.</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/owner/O-CHAT-REACTED.png" width="160" alt="Owner reactions and emojis"><br><b>Owner reactions and emojis</b><br><sub>Owner conversation showing emoji messages and reaction counts.</sub></td>
-<td></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-CHAT-REACT.png" width="160" alt="Reaction picker"><br><b>Reaction picker</b><br><sub>Long-press a message to choose an emoji reaction.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-CHAT-REACTED.png" width="160" alt="Photos, emojis and reactions"><br><b>Photos, emojis and reactions</b><br><sub>Conversation showing a photo, an emoji message and reactions.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/owner/O-CHAT-REACTED.png" width="160" alt="Owner reactions and emojis"><br><b>Owner reactions and emojis</b><br><sub>Owner conversation showing emoji messages and reaction counts.</sub></td>
+<td width="25%"></td>
 </tr>
 </table>
 
 ### Message notifications & in-app banners
 
-<table>
+<table width="100%">
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-NOTIFS-CHAT.png" width="160" alt="Message notifications"><br><b>Message notifications</b><br><sub>Example message alerts in the entrant notification list.</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-MESSAGE-BANNER.png" width="160" alt="New message banner"><br><b>New message banner</b><br><sub>In-app preview of an incoming text message.</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-MESSAGE-BANNER-PHOTO.png" width="160" alt="Photo message banner"><br><b>Photo message banner</b><br><sub>Preview of an incoming photo message.</sub></td>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-MESSAGE-BANNER-EMOJI.png" width="160" alt="Emoji message banner"><br><b>Emoji message banner</b><br><sub>Preview of an incoming emoji message.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-NOTIFS-CHAT.png" width="160" alt="Message notifications"><br><b>Message notifications</b><br><sub>Example message alerts in the entrant notification list.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-MESSAGE-BANNER.png" width="160" alt="New message banner"><br><b>New message banner</b><br><sub>In-app preview of an incoming text message.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-MESSAGE-BANNER-PHOTO.png" width="160" alt="Photo message banner"><br><b>Photo message banner</b><br><sub>Preview of an incoming photo message.</sub></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-MESSAGE-BANNER-EMOJI.png" width="160" alt="Emoji message banner"><br><b>Emoji message banner</b><br><sub>Preview of an incoming emoji message.</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-MESSAGE-BANNER-REACTION.png" width="160" alt="Reaction banner (design example)"><br><b>Reaction banner (design example)</b><br><sub>Illustrative reaction-only banner; not a current app trigger.</sub></td>
-<td></td>
-<td></td>
-<td></td>
+<td align="center" valign="top" width="25%"><img src="https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/images/part4/images/ui/entrant/E-MESSAGE-BANNER-REACTION.png" width="160" alt="Reaction banner (design example)"><br><b>Reaction banner (design example)</b><br><sub>Illustrative reaction-only banner; not a current app trigger.</sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
 </tr>
 </table>
 
