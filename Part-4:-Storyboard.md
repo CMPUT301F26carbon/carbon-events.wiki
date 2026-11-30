@@ -18,7 +18,7 @@ Read each sequence from left to right. Solid **NEXT** arrows continue the scenar
 
 ## Launch Storyboard
 
-![Access index](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part4/storyboard/00-access-index.png)
+![Access index](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/storyboard/00-access-index.png)
 
 ![S01 — Create an account with email](https://raw.githubusercontent.com/CMPUT301F26carbon/carbon-events/master/images/part4/storyboard/S01-create-an-account-with-email.png)
 
