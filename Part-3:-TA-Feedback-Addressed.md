@@ -25,5 +25,5 @@
 
 | TA comment | How we addressed it | Where |
 |---|---|---|
-| Include the copyright year and owners on the GPL-3.0 license. | Added "Copyright (C) 2026 Team Carbon" with all six members' names to the LICENSE file and the README. | [LICENSE](https://github.com/CMPUT301F26carbon/carbon-events/blob/master/LICENSE) |
+| Include the copyright year and owners on the GPL-3.0 license. | Added "Copyright (C) 2026 Team Carbon" with all six members' names to the LICENSE file and the README. | [LICENSE](https://github.com/CMPUT301F26carbon/carbon-events/blob/prj_part-4/LICENSE) |
 | Indicate the wow factor in the wiki, issues, CRC cards, and UI mockups. | Our wow factor is the messaging tool. It has its own wiki page, a Messaging card in the CRC cards, "Wow factor" labels on its UI mockups, and a `wow-factor` label on its GitHub issue. | [Part 3: Wow Factor](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-Wow-Factor), [Part 3: CRC Cards](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-CRC-Cards), [Part 3: UI Mockups](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Part-3:-UI-Mockups) |
