@@ -1,7 +1,6 @@
-### 🏕️ **Carbon-Events wiki**
+### 🏠 [Home](https://github.com/CMPUT301F26carbon/carbon-events/wiki/)
 
-- 🏠 [Home](https://github.com/CMPUT301F26carbon/carbon-events/wiki/)
-- 📜 [Rules](https://github.com/CMPUT301F26carbon/carbon-events/wiki/1.-Rules)
+### 📜 [Rules](https://github.com/CMPUT301F26carbon/carbon-events/wiki/1.-Rules)
 
 ### 🗓️ **Meetings**
 - [Sep 23](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-1:-September-23,-2026)
