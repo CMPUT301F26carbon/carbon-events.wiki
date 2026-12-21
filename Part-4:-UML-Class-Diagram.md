@@ -12,7 +12,7 @@ The design follows **MVC**:
  
 ## Diagram 1: Model classes
  
-![Model classes](https://github.com/CMPUT301F26carbon/carbon-events/blob/master/images/uml/uml-1-model.png?raw=true)
+![Model classes](https://github.com/CMPUT301F26carbon/carbon-events/blob/prj_part-4/images/uml/uml-1-model.png?raw=true)
  
 - Most lines come from an ID field in the code (for example `Campsite.ownerId`); "follows" comes from each campsite's followers list.
 - The diagrams show key attributes and methods: private implementation fields, display-only helpers and test-only classes are left out.
@@ -21,7 +21,7 @@ The design follows **MVC**:
 - New in Part 4: one lottery over several campsites. Each campsite gets its own `Lottery`, and they share `groupId` and `name`; `hostId` is the owner who created it. A `LotteryInvite` asks another owner's campsite to join, and accepting adds its `Lottery` to the group.
 ## Diagram 2: Data layer
  
-![Data layer](https://github.com/CMPUT301F26carbon/carbon-events/blob/master/images/uml/uml-2-data-layer.png?raw=true)
+![Data layer](https://github.com/CMPUT301F26carbon/carbon-events/blob/prj_part-4/images/uml/uml-2-data-layer.png?raw=true)
  
 - Controllers reach data only through `AppContainer`. In the app it holds `FirestoreEventsStore` and
   `FirebaseAuthStore`; tests use `InMemoryEventsStore` and `InMemoryAuth`.
@@ -34,7 +34,7 @@ The design follows **MVC**:
 - `PhoneLogin` lets an account made with a phone number sign in. `LoadErrors` reports a live read that still fails after its retries, so the app can show a Try again banner.
 ## Diagram 3: MVC controllers and screens
  
-![MVC controllers](https://github.com/CMPUT301F26carbon/carbon-events/blob/master/images/uml/uml-3-mvc-controllers.png?raw=true)
+![MVC controllers](https://github.com/CMPUT301F26carbon/carbon-events/blob/prj_part-4/images/uml/uml-3-mvc-controllers.png?raw=true)
  
 - Each «Boundary» screen sends user input to its «Control» `ViewModel`.
 - Every controller is a `ViewModel` and gets its data from `AppContainer` (the `-container: AppContainer` attribute, or a constructor parameter).
@@ -43,7 +43,7 @@ The design follows **MVC**:
 - New in Part 4: `LotteryPageViewModel` (joining and leaving a lottery over several campsites) and `OwnerPickViewModel` (choosing which owner to message).
 ## Diagram 4: Domain rules the stores use
  
-![Domain rules](https://github.com/CMPUT301F26carbon/carbon-events/blob/master/images/uml/uml-4-domain-rules.png?raw=true)
+![Domain rules](https://github.com/CMPUT301F26carbon/carbon-events/blob/prj_part-4/images/uml/uml-4-domain-rules.png?raw=true)
  
 - Both stores call the same rule objects, so the app and the tests follow identical logic.
 - `WaitlistPolicy` and `BookingPolicy` return an error (or `null` when allowed); the store then throws the matching exception.
@@ -52,7 +52,7 @@ The design follows **MVC**:
   `StayPeriods` keeps the spots a night within each campsite's size.
 ## Diagram 5: Rules used by controllers and screens, and the app entry point
  
-![Screen rules and app entry](https://github.com/CMPUT301F26carbon/carbon-events/blob/master/images/uml/uml-5-screen-rules-and-app-entry.png?raw=true)
+![Screen rules and app entry](https://github.com/CMPUT301F26carbon/carbon-events/blob/prj_part-4/images/uml/uml-5-screen-rules-and-app-entry.png?raw=true)
  
 - Each arrow from a controller shows a rule object it uses.
 - `MainActivity` sets up `AppContainer`, passes deep links to `PromoLinks` (which reads them with `QrCodes`),
