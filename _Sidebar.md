@@ -2,11 +2,11 @@
 * [Rules](https://github.com/CMPUT301F26carbon/carbon-events/wiki/1.-Rules)
 * Meetings
   * [Sep 23](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-1:-September-23,-2026)
-  * [Oct 8](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-2:-October-8,-2026)
+  * [Oct 08](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-2:-October-8,-2026)
   * [Oct 14](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-3:-October-14,-2026)
   * [Oct 21](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-4:-October-21,-2026)
   * [Oct 28](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-5:-October-28,-2026)
-  * [Nov 4](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-6:-November-04,-2026)
+  * [Nov 04](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-6:-November-04,-2026)
   * [Nov 18](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-7:-November-18,-2026)
   * [Nov 25](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-8:-November-25,-2026)
   * [Nov 30](https://github.com/CMPUT301F26carbon/carbon-events/wiki/Meeting-Minutes-9:-November-30,-2026)
